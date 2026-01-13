@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Developer Portfolio Home</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2513ec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#121022",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .soft-gradient-blob {
+            background: radial-gradient(circle at 50% 50%, rgba(37, 19, 236, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-[#121118] dark:text-white font-display">
+    <nav
+        class="sticky top-0 z-50 w-full border-b border-solid border-[#f0f0f4] dark:border-white/10 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+                    <span class="material-symbols-outlined text-xl">terminal</span>
+                </div>
+                <h2 class="text-lg font-bold tracking-tight">Bakdaulet Dev.</h2>
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#about">About</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#experience">Experience</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#projects">Projects</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#contact">Contact</a>
+                <button
+                    class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg text-sm font-bold transition-all">
+                    Resume
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="max-w-[1200px] mx-auto px-6">
+        <section class="relative py-20 md:py-32 overflow-hidden" id="about">
+            <div class="absolute -top-24 -right-24 size-[600px] soft-gradient-blob pointer-events-none"></div>
+            <div class="flex flex-col md:flex-row items-center gap-12 relative z-10">
+                <div class="flex-1 flex flex-col gap-6">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                        </span>
+                        Available for new projects and jobs
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-black leading-tight tracking-[-0.033em]">
+                        Hi, I'm <span class="text-primary">Bakdaulet</span>.<br />Full-Stack Web Developer.
+                    </h1>
+                    <p class="text-lg text-[#656189] dark:text-gray-400 max-w-[600px] leading-relaxed">
+                        I build scalable web applications and high-performance digital experiences with modern
+                        technologies. Specialized in React and Node.js.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a
+                            class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-lg shadow-primary/20 transition-all flex items-center gap-2" href="#projects">
+                            View Projects
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                        <a
+                            class="bg-white dark:bg-white/5 border border-[#dcdbe6] dark:border-white/10 hover:bg-gray-50 dark:hover:bg-white/10 px-8 py-4 rounded-xl font-bold text-lg transition-all" href="#contact">
+                            Contact Me
+                    </a>
+                    </div>
+                </div>
+                <div class="flex-1 w-full max-w-[500px]">
+                    <div
+                        class="aspect-square bg-white dark:bg-white/5 border border-[#dcdbe6] dark:border-white/10 p-4 rounded-[2rem] shadow-2xl">
+                        <div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-[1.5rem]"
+                            data-alt="Professional developer portrait with abstract tech background"
+                            style='background-image: url("image.jpg");'>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 border-t border-[#f0f0f4] dark:border-white/10" id="experience">
+            <div class="flex flex-col gap-2 mb-12">
+                <h2 class="text-3xl font-bold tracking-tight">Professional Experience</h2>
+                <div class="h-1 w-12 bg-primary rounded-full"></div>
+            </div>
+            <div class="relative max-w-4xl">
+                <div
+                    class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 h-full w-px bg-[#dcdbe6] dark:bg-white/10">
+                </div>
+                <div class="space-y-12">
+                    <div class="relative flex flex-col md:flex-row items-center gap-8 group">
+                        <div class="flex-1 md:text-right order-2 md:order-1">
+                            <div
+                                class="bg-white dark:bg-white/5 p-6 rounded-2xl border border-[#dcdbe6] dark:border-white/10 shadow-sm transition-all group-hover:border-primary/50">
+                                <span class="text-xs font-bold text-primary uppercase tracking-wider">2025 AUG - 
+                                    2026 JAN (6 MON)</span>
+                                <h3 class="text-xl font-bold mt-1">Junior Web Developer</h3>
+                                <p class="text-sm font-semibold text-[#656189] dark:text-gray-300">QalanKZ
+                                </p>
+                                <ul
+                                    class="mt-4 text-sm text-[#656189] dark:text-gray-400 space-y-2 list-disc list-inside md:list-none">
+                                    <li>Worked with React to render math problems on content.</li>
+                                    <li>Learned to work with Elixir backend. Created new math problems on the website.</li>
+                                    <li>Fixed bugs that were related to the content of the website.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div
+                            class="z-10 absolute left-0 md:left-1/2 transform -translate-x-1/2 size-4 rounded-full bg-primary ring-4 ring-white dark:ring-background-dark shadow-lg">
+                        </div>
+                        <div class="flex-1 hidden md:block order-2"></div>
+                    </div>
+                    <div class="relative flex flex-col md:flex-row items-center gap-8 group">
+                        <div class="flex-1 hidden md:block"></div>
+                        <div
+                            class="z-10 absolute left-0 md:left-1/2 transform -translate-x-1/2 size-4 rounded-full bg-primary ring-4 ring-white dark:ring-background-dark shadow-lg">
+                        </div>
+                        <div class="flex-1 order-2">
+                            <div
+                                class="bg-white dark:bg-white/5 p-6 rounded-2xl border border-[#dcdbe6] dark:border-white/10 shadow-sm transition-all group-hover:border-primary/50">
+                                <span class="text-xs font-bold text-primary uppercase tracking-wider">2026 JAN - Present</span>
+                                <h3 class="text-xl font-bold mt-1">Freelance Web Developer</h3>
+                                <p class="text-sm font-semibold text-[#656189] dark:text-gray-300">Self-Employed</p>
+                                <ul
+                                    class="mt-4 text-sm text-[#656189] dark:text-gray-400 space-y-2 list-disc list-inside">
+                                    <li>Mastering the knowledge I have about web development</li>
+                                    <li>Gaining more experience through building real world projects. 
+                                    </li>
+                                    <li>Learning new technologies to stay as an in demand web developer.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 border-t border-[#f0f0f4] dark:border-white/10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <div class="flex flex-col gap-2 mb-8">
+                        <h2 class="text-3xl font-bold tracking-tight">Education</h2>
+                        <div class="h-1 w-12 bg-primary rounded-full"></div>
+                    </div>
+                    <div class="space-y-6">
+                        <div
+                            class="flex gap-4 items-start p-4 rounded-xl bg-white dark:bg-white/5 border border-[#dcdbe6] dark:border-white/10">
+                            <div
+                                class="size-10 shrink-0 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+                                <span class="material-symbols-outlined">school</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold">B.S. in Computer Science</h3>
+                                <p class="text-sm text-[#656189] dark:text-gray-400">SDU University</p>
+                                <p class="text-xs text-primary font-bold mt-1 uppercase">2023 - 2027</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex gap-4 items-start p-4 rounded-xl bg-white dark:bg-white/5 border border-[#dcdbe6] dark:border-white/10">
+                            <div
+                                class="size-10 shrink-0 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+                                <span class="material-symbols-outlined">workspace_premium</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold">Full-Stack Web Development Bootcamp by Dr. Angela Yu</h3>
+                                <p class="text-sm text-[#656189] dark:text-gray-400">Udemy</p>
+                                <p class="text-xs text-primary font-bold mt-1 uppercase">2025</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex gap-4 items-start p-4 rounded-xl bg-white dark:bg-white/5 border border-[#dcdbe6] dark:border-white/10">
+                            <div
+                                class="size-10 shrink-0 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+                                <span class="material-symbols-outlined">workspace_premium</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold">Computer Networks Certificate</h3>
+                                <p class="text-sm text-[#656189] dark:text-gray-400">Netacad</p>
+                                <p class="text-xs text-primary font-bold mt-1 uppercase">2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex flex-col gap-2 mb-8">
+                        <h2 class="text-3xl font-bold tracking-tight">Languages</h2>
+                        <div class="h-1 w-12 bg-primary rounded-full"></div>
+                    </div>
+                    <div
+                        class="space-y-8 p-6 rounded-2xl bg-white dark:bg-white/5 border border-[#dcdbe6] dark:border-white/10">
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">Kazakh</span>
+                                <span class="text-xs font-bold text-primary uppercase">Native / C2</span>
+                            </div>
+                            <div class="w-full h-2 bg-[#f0f0f4] dark:bg-white/10 rounded-full overflow-hidden">
+                                <div class="w-full h-full bg-primary rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">English</span>
+                                <span class="text-xs font-bold text-primary uppercase">Upper Intermediate / B2</span>
+                            </div>
+                            <div class="w-full h-2 bg-[#f0f0f4] dark:bg-white/10 rounded-full overflow-hidden">
+                                <div class="w-[85%] h-full bg-primary rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold">Russian</span>
+                                <span class="text-xs font-bold text-primary uppercase">Upper Intermadiate / B2</span>
+                            </div>
+                            <div class="w-full h-2 bg-[#f0f0f4] dark:bg-white/10 rounded-full overflow-hidden">
+                                <div class="w-[85%] h-full bg-primary rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 border-t border-[#f0f0f4] dark:border-white/10" id="skills">
+            <div class="flex flex-col gap-2 mb-12">
+                <h2 class="text-3xl font-bold tracking-tight">Technical Skills</h2>
+                <div class="h-1 w-12 bg-primary rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div
+                    class="group flex flex-col gap-4 p-8 rounded-2xl border border-[#dcdbe6] dark:border-white/10 bg-white dark:bg-white/5 hover:border-primary/50 transition-all duration-300">
+                    <div class="size-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined text-3xl">desktop_windows</span>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <h3 class="text-xl font-bold">Frontend</h3>
+                        <p class="text-[#656189] dark:text-gray-400 text-sm leading-relaxed">
+                            Crafting responsive, accessible, and performant user interfaces using modern frameworks.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">React</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">Next.js</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">TypeScript</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">Tailwind
+                                CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="group flex flex-col gap-4 p-8 rounded-2xl border border-[#dcdbe6] dark:border-white/10 bg-white dark:bg-white/5 hover:border-primary/50 transition-all duration-300">
+                    <div class="size-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined text-3xl">database</span>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <h3 class="text-xl font-bold">Backend</h3>
+                        <p class="text-[#656189] dark:text-gray-400 text-sm leading-relaxed">
+                            Building robust server-side logic, secure APIs, and managing high-performance databases.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">Node.js</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">PostgreSQL</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">MongoDB</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">Express</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="group flex flex-col gap-4 p-8 rounded-2xl border border-[#dcdbe6] dark:border-white/10 bg-white dark:bg-white/5 hover:border-primary/50 transition-all duration-300">
+                    <div class="size-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined text-3xl">build</span>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <h3 class="text-xl font-bold">Tools &amp; Deploy</h3>
+                        <p class="text-[#656189] dark:text-gray-400 text-sm leading-relaxed">
+                            Streamlining development workflows and ensuring reliable deployment pipelines.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">Git</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">GitHub</span>
+                            <span
+                                class="px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-semibold">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 border-t border-[#f0f0f4] dark:border-white/10" id="projects">
+            <div class="flex items-center justify-between mb-12">
+                <div class="flex flex-col gap-2">
+                    <h2 class="text-3xl font-bold tracking-tight">Featured Projects</h2>
+                    <div class="h-1 w-12 bg-primary rounded-full"></div>
+                </div>
+                <a class="text-primary font-bold text-sm flex items-center gap-1 hover:underline" href="#">
+                    View GitHub
+                    <span class="material-symbols-outlined text-sm">open_in_new</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div
+                    class="group flex flex-col rounded-2xl overflow-hidden border border-[#dcdbe6] dark:border-white/10 bg-white dark:bg-white/5 hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+                    <div class="aspect-video relative overflow-hidden">
+                        <div class="absolute inset-0 bg-primary/10 group-hover:bg-primary/0 transition-colors z-10">
+                        </div>
+                        <div class="w-full h-full bg-center bg-cover bg-no-repeat transition-transform duration-500 group-hover:scale-110"
+                            data-alt="SaaS Dashboard Interface Project"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9_loZaa1hI-KeZiMdhsEbSMZoJmZRtrW4kgXpgHS-MzFKKuN5xYFolW4A7UrpvUTm0-l8Uu6QRn8v7u1nOQmgnQmSWf2FTj_hVnQ3OHYvFL0y64RnRczbsA9cJGz-A29aY-KVpyVua5oisIdR_N9LTWmYflr2TAWJplBXtJerhMCzSkTQQejNW73rD4WJZTdMFoXWK3yWuvvBb4JIaOAENnB2H6GS2rR7x02-yHNCeP_FQfLAk9hUI0gIAVqR2BuxbhBM8PK9ApU");'>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col gap-4">
+                        <div class="flex items-center gap-2">
+                            <span
+                                class="px-2 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase">React</span>
+                            <span
+                                class="px-2 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase">Tailwind</span>
+                        </div>
+                        <h3 class="text-xl font-bold">Cloud Analytics Dashboard</h3>
+                        <p class="text-[#656189] dark:text-gray-400 text-sm leading-relaxed">
+                            A real-time data visualization platform for monitoring multi-cloud infrastructure metrics
+                            and costs.
+                        </p>
+                        <div class="flex items-center gap-4 mt-2">
+                            <a class="text-[#121118] dark:text-white hover:text-primary transition-colors flex items-center gap-1 text-sm font-bold"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">code</span> Code
+                            </a>
+                            <a class="text-[#121118] dark:text-white hover:text-primary transition-colors flex items-center gap-1 text-sm font-bold"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">visibility</span> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="group flex flex-col rounded-2xl overflow-hidden border border-[#dcdbe6] dark:border-white/10 bg-white dark:bg-white/5 hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+                    <div class="aspect-video relative overflow-hidden">
+                        <div class="absolute inset-0 bg-primary/10 group-hover:bg-primary/0 transition-colors z-10">
+                        </div>
+                        <div class="w-full h-full bg-center bg-cover bg-no-repeat transition-transform duration-500 group-hover:scale-110"
+                            data-alt="E-commerce mobile app showcase"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDKDwqfiVZEGXA8pa-agKY60_35YJd6fzM-D5eq670YJ7GT8NzCfEFE6pNN68mxvNK18okCcQDZ5PJwHbzpe-1pE4GJ32fRwZZ6crtmDobJAkvoQHAgSfAEeqA5Ka0_N9wxPSBHgWm6eKiiGX6BwE1hdmyEoZ0E4wcwwYxhtdcrFn_NVEBZtEvSVM82Hvs4Qr33nauhr79pbJ4UFgcRO9VMIc9tSm6VNrnbmPpc5LrfQZ9fH1x8BsQAUIFLlC316Fj2cOFeKPtSIO8");'>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col gap-4">
+                        <div class="flex items-center gap-2">
+                            <span
+                                class="px-2 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase">Node.js</span>
+                            <span
+                                class="px-2 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase">Stripe</span>
+                        </div>
+                        <h3 class="text-xl font-bold">EdgeCommerce Engine</h3>
+                        <p class="text-[#656189] dark:text-gray-400 text-sm leading-relaxed">
+                            Ultra-fast e-commerce backend with headless CMS integration and custom checkout flows.
+                        </p>
+                        <div class="flex items-center gap-4 mt-2">
+                            <a class="text-[#121118] dark:text-white hover:text-primary transition-colors flex items-center gap-1 text-sm font-bold"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">code</span> Code
+                            </a>
+                            <a class="text-[#121118] dark:text-white hover:text-primary transition-colors flex items-center gap-1 text-sm font-bold"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">visibility</span> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="group flex flex-col rounded-2xl overflow-hidden border border-[#dcdbe6] dark:border-white/10 bg-white dark:bg-white/5 hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+                    <div class="aspect-video relative overflow-hidden">
+                        <div class="absolute inset-0 bg-primary/10 group-hover:bg-primary/0 transition-colors z-10">
+                        </div>
+                        <div class="w-full h-full bg-center bg-cover bg-no-repeat transition-transform duration-500 group-hover:scale-110"
+                            data-alt="Social media messaging app concept"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA7m-gnHig2UX9Uez12Vmha4_aF34GRV3UBK273QliEg8TpzvKdkQq8Avu0AWH32-GZ8gZMlucrKt02HZb47fHOD8QSVXjhC3bnlK13Prsj4cCPasPq90hzLNoQVhSf-qbozMv-I-B5htcR_6eKWKSN0UbSXRGzs7HEbEmg2_1uUOgV58fhxgUfmlBChYMG-QgH0vt8-keuidABvzQYb-GV92PmtLDFE05Xg8HoZj-XIQ0bXuuirLxxQgnhSF2SdbcSAWku6aMR-TI");'>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col gap-4">
+                        <div class="flex items-center gap-2">
+                            <span
+                                class="px-2 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase">Socket.io</span>
+                            <span
+                                class="px-2 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase">Express</span>
+                        </div>
+                        <h3 class="text-xl font-bold">SyncChat Pro</h3>
+                        <p class="text-[#656189] dark:text-gray-400 text-sm leading-relaxed">
+                            A secure, end-to-end encrypted messaging application for remote enterprise teams.
+                        </p>
+                        <div class="flex items-center gap-4 mt-2">
+                            <a class="text-[#121118] dark:text-white hover:text-primary transition-colors flex items-center gap-1 text-sm font-bold"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">code</span> Code
+                            </a>
+                            <a class="text-[#121118] dark:text-white hover:text-primary transition-colors flex items-center gap-1 text-sm font-bold"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">visibility</span> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 border-t border-[#f0f0f4] dark:border-white/10 mb-20" id="contact">
+            <div class="flex flex-col items-center text-center max-w-[600px] mx-auto gap-4 mb-16">
+                <h2 class="text-4xl font-black tracking-tight">Let's Connect</h2>
+                <p class="text-lg text-[#656189] dark:text-gray-400 leading-relaxed">
+                    I'm currently looking for new opportunities. Whether you have a question or just want to say hi,
+                    feel free to reach out through any of these platforms!
+                </p>
+            </div>
+            <div class="max-w-[800px] mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <a class="group flex flex-col items-center gap-4 p-8 rounded-2xl bg-white dark:bg-white/5 border border-[#dcdbe6] dark:border-white/10 hover:border-primary/50 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 text-center"
+                        href="https://www.linkedin.com/in/bakdaulet-baikozha-5b7238345/">
+                        <div
+                            class="size-16 rounded-2xl bg-primary/5 group-hover:bg-primary/10 flex items-center justify-center text-primary transition-colors">
+                            <span class="material-symbols-outlined text-3xl">link</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">LinkedIn</h3>
+                            <p class="text-sm text-[#656189] dark:text-gray-400 mt-1">Professional network</p>
+                        </div>
+                    </a>
+                    <a class="group flex flex-col items-center gap-4 p-8 rounded-2xl bg-white dark:bg-white/5 border border-[#dcdbe6] dark:border-white/10 hover:border-primary/50 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 text-center"
+                        href="https://github.com/Bakdaulet06">
+                        <div
+                            class="size-16 rounded-2xl bg-primary/5 group-hover:bg-primary/10 flex items-center justify-center text-primary transition-colors">
+                            <span class="material-symbols-outlined text-3xl">code</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">GitHub</h3>
+                            <p class="text-sm text-[#656189] dark:text-gray-400 mt-1">Source code &amp; projects</p>
+                        </div>
+                    </a>
+                    <a class="group flex flex-col items-center gap-4 p-8 rounded-2xl bg-white dark:bg-white/5 border border-[#dcdbe6] dark:border-white/10 hover:border-primary/50 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 text-center"
+                        href="https://t.me/some1bodi">
+                        <div
+                            class="size-16 rounded-2xl bg-primary/5 group-hover:bg-primary/10 flex items-center justify-center text-primary transition-colors">
+                            <span class="material-symbols-outlined text-3xl">send</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Telegram</h3>
+                            <p class="text-sm text-[#656189] dark:text-gray-400 mt-1">Instant messaging</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="py-12 bg-white dark:bg-background-dark border-t border-[#f0f0f4] dark:border-white/10 text-center">
+        <p class="text-sm text-[#656189] dark:text-gray-400">
+            © 2026 Bakdaulet Dev. Built with passion &amp; modern tools.
+        </p>
+    </footer>
+</body>
+</html>
